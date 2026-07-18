@@ -12,12 +12,18 @@ Asisten belajar berbasis Google Gemini AI menggunakan Streamlit.
 
 ---
 
+## Persyaratan
+
+- Python 3.11 atau lebih baru
+- Google Gemini API Key
+- Koneksi Internet
+
 ## Instalasi
 
 Clone repository
 
 ```bash
-git clone https://github.com/USERNAME/EduGuide-AI.git
+git clone https://github.com/jeremiahnugroho/EduGuide-AI.git
 ```
 
 Masuk folder
